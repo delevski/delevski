@@ -62,12 +62,12 @@ I am a technology leader with 15+ years of experience in R&D, product innovation
 <!-- AUTO-PROJECTS:START -->
 | Project | Language | Stars | Activity |
 |---|---:|---:|---|
-| [profolio-reel](https://github.com/delevski/profolio-reel) | MDX | 0 | Updated 2026-12-22 |
+| [profolio-reel](https://github.com/delevski/profolio-reel) | MDX | 0 | Updated 2026-12-23 |
+| [finesse](https://github.com/delevski/finesse) | TypeScript | 10 | Updated 2026-12-23 |
 | [smileyon](https://github.com/delevski/smileyon) | Dart | 0 | Updated 2026-12-17 |
 | [agent-office-demo](https://github.com/delevski/agent-office-demo) | JavaScript | 1 | Updated 2026-11-28 |
 | [mks-demo](https://github.com/delevski/mks-demo) | HTML | 0 | Updated 2026-11-27 |
 | [bridgewise-demo](https://github.com/delevski/bridgewise-demo) | HTML | 0 | Updated 2026-11-23 |
-| [RAG-test](https://github.com/delevski/RAG-test) | TypeScript | 0 | Updated 2026-11-18 |
 
-<sub>Auto-updated from public GitHub repositories. Last refreshed: 2026-12-22</sub>
+<sub>Auto-updated from public GitHub repositories. Last refreshed: 2026-12-23</sub>
 <!-- AUTO-PROJECTS:END -->
